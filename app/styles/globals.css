@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import "./abstracts/variables.css";
+@import "./abstracts/utilities.css";
+@import "./abstracts/mixin.css";
+
+@import "./layout/header.css";
+@import "./layout/footer.css";
+@import "./component/hero.css";
+@import "./home.css";
+@import "./pages/courses.css";
+
+html, body{
+  height: 100%;
+  width: 100%;
+}
+
+.container{
+  max-width: 1248px !important;
+  margin: auto !important;
+
+}
+
+.courses-card-grid .courses-card{
+  /* box-shadow: rgba( 0,0,0,0.07) 0px 0px 14px 0px; */
+  transition: box-shadow 0.4s ease-in-out;
+}
+
+.courses-card-grid .courses-card:hover{
+   box-shadow: rgba(0, 0, 0, 0.19)0px 0px 24px 0px;
+   overflow: visible !important;
+}
+
+.courses-card-grid .courses-card .content-wrapper{
+  height: 218px;
+}
+.courses-card-grid .courses-card .image-wrapper{
+  height: 147px;
+  width: 100%;
+  
+}
+.courses-card-grid .courses-card .image-wrapper img{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+

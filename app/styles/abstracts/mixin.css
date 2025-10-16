@@ -1,0 +1,17 @@
+
+@media (max-width:768px) {
+    .container{
+        padding-left:12px;
+        padding-right: 12px;
+
+    }
+    .section-padding{
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+
+    .empowering-g-section .thumbnail-vedio-wrapper{
+        height:initial !important;
+    }
+    
+}

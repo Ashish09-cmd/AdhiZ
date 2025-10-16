@@ -1,0 +1,36 @@
+.empowering-g-section {
+}
+.empowering-g-section .thumbnail-vedio-wrapper {
+  height: 367px;
+}
+
+.empowering-g-section .thumbnail-vedio-wrapper .thumbnail-vedio-icon {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.empowering-g-section .thumbnail-vedio-wrapper .icon-wrapper {
+  height: 74px;
+  width: 74px;
+  background-color: var(--color-gray-50);
+  border-radius: 50%;
+}
+
+.specilized-goals-section .image-skills {
+  /* width: 1128px; */
+  height: 670px;
+  
+}
+.specilized-goals-section .image-skills .image-mask{
+   position: absolute;
+   right: 0;
+   top: 0;
+   height: 100%;
+}
+
+.specilized-goals-section .image-skills .image-mask img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

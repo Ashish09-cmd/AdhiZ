@@ -1,0 +1,15 @@
+
+/* header  */
+header .logo{
+   width: 120px;
+  
+}
+
+header .logo img{
+  width: auto;
+  height: 100%;
+}
+
+header form{
+  width: 418px;
+}

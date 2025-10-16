@@ -1,0 +1,7 @@
+.course-detail-section .course-banner-wrapper .banner-image .overlay {
+  /* background-color: rgba(255, 0, 0, 0.378); */
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  background-image:linear-gradient(to right,#242767 , #24276700 );
+}
