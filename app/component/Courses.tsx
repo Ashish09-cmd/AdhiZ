@@ -3,7 +3,7 @@ import { GoArrowRight } from "react-icons/go";
 import { CoursesData } from "../data/api";
 import Link from "next/link";
 import SingleCourseGridItem from "@/components/Course/SingleCourseGridItem";
-import { PrimaryLink } from "@/components/ui/Button/Button";
+import { PrimaryButton, PrimaryLink } from "@/components/ui/Button/Button";
 
 const Courses = () => {
   return (
@@ -21,21 +21,15 @@ const Courses = () => {
 
             <div className="grid sm:grid-cols-2 mb-4  md:grid-cols-3 lg:grid-cols-4  gap-6 courses-card-grid">
               {CoursesData.slice(0, 4).map((course) => (
-                <SingleCourseGridItem course={course} />
+                <SingleCourseGridItem course={course} key={course.id}/>
               ))}
             </div>
             <div className="mt-12 text-center">
               <PrimaryLink src="#allCourses">SEE ALL COURSES</PrimaryLink>
-              
-              <a
-                href="#allCourses"
-                className="text-sm font-medium font-dmSans px-6 text-[#25256B]  py-4 border border-[#25256B]"
-              >
-                SEE ALL COURSES
-              </a>
             </div>
           </div>
         </div>
+       
       
     </>
   );

@@ -4,9 +4,8 @@ import { Tailored } from "../data/api";
 const TailoredLearner = () => {
   return (
     <>
-      <section className="bg-white font-dmSans">
-        <div className="container py-64">
-          <div>
+      <section className=" font-dmSans">
+        <div className="container py-16">
             <div className="text-center mb-8 max-w-824 mx-auto">
               <h2 className="font-poppins font-bold text-2xl line-height-2xl text-primary-title">
                 Tailored Learning for Everyone
@@ -34,7 +33,6 @@ const TailoredLearner = () => {
                 </div>
               ))}
             </div>
-          </div>
         </div>
       </section>
     </>

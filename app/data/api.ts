@@ -3,11 +3,12 @@ import { ISingleCourseItem } from "@/components/Course/SingleCourseGridItem";
 export const CoursesData: Array<ISingleCourseItem>=[
     {
         id:1,
-        title:"The Essential Program The Essential Program The Essential Program The Essential Program The Essential Program The Essential Program",
+        title:"The Essential Program",
         slug:'the-essential-program',
         images:"./assets/data/course1.png",
         duration:"4-6",
         description:"Students, Entry-level Job Seekers, Fresh Graduates",
+       
     },
      {
         id:2,
@@ -59,3 +60,5 @@ export const Tailored   =[
     },
     
 ]
+
+

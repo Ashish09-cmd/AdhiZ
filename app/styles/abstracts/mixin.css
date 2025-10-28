@@ -13,5 +13,8 @@
     .empowering-g-section .thumbnail-vedio-wrapper{
         height:initial !important;
     }
+    .image-wrapper{
+        height: auto !important;
+    }
     
 }
