@@ -8,7 +8,6 @@
   --color-black: #000;
 
   /* green-color */
-  /* --green-50: #f1f9f2; */
   --color-green-50:#F1F9F2;
   --color-green-100: #e2f3e5;
   --color-green-200: #c9e9ce;
@@ -195,7 +194,7 @@
   --font-weight-black: 900;
 
    /* font size */
-  --text-vsx:12px;
+  --text-vxs:12px;
   --text-xs: 14px;
   --text-sm: 16px;
   --text-md: 18px;
